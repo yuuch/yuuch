@@ -1,32 +1,35 @@
 # Hi, I'm Yuuch.
 
-**Database Kernel Engineer · Query Engine Developer**
+Database Kernel Engineer & Query Engine Developer.
 
-Building fast analytical query engines.
+Passionate about building high-performance database systems.
 
-## Currently building
+## Featured Project
 
-### [pg_yaap](https://github.com/yuuch/pg_yaap)
-
-An independent query optimizer and multi-process vectorized
-execution engine for PostgreSQL.
+### [pg_yaap — Yet Another Analytic Processing](https://github.com/yuuch/pg_yaap)
 
 [![Stars](https://img.shields.io/github/stars/yuuch/pg_yaap?style=flat-square)](https://github.com/yuuch/pg_yaap)
 [![License](https://img.shields.io/github/license/yuuch/pg_yaap?style=flat-square)](https://github.com/yuuch/pg_yaap)
 
-**TPC-H SF100 · Native PostgreSQL Heap Tables**
+A modern analytical query engine built natively for PostgreSQL.
 
-| Warm Cache | Cold Cache |
-| :---: | :---: |
-| **15.88×** | **2.58×** |
+- Independent query optimizer
+- Vectorized execution engine
+- Multi-process pipeline parallelism
+- Out-of-core execution
+- SIMD & JIT acceleration
 
-Speedup over pg_duckdb across all 22 queries.
-See the project README for benchmark methodology.
+No ETL. No storage changes. Just faster PostgreSQL.
 
-## Interests
+[Explore the project →](https://github.com/yuuch/pg_yaap)
 
-`Database Internals` `Query Optimization`
-`Vectorized Execution` `Parallel Computing` `OLAP / HTAP`
+## Technical Interests
+
+- Database Internals
+- Query Optimization & Execution
+- Vectorized & Parallel Computing
+- Memory Management & Storage I/O
+- OLAP / HTAP Architecture
 
 ---
 
